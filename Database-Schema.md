@@ -66,7 +66,18 @@
 
 ***
 
-
+| Table       | events    |          |
+|-------------|-----------|----------|
+| Column Name | Data Type | Details  |
+| id          | int       | PK       |
+| hostId      | int       | not null |
+| venueId     | int       | not null |
+| categoryId  | int       | not null |
+| name        | string    | not null |
+| date        | datetime  | not null |
+| capacity    | int       | not null |
+| createdAt   | timestamp |          |
+| updatedAt   | timestamp |          |
 
 
 
