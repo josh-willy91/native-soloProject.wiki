@@ -1,34 +1,34 @@
-# Account Creation
-- User Can sign up, log in, and log out 
+# Account Authentication 
+### There are three sections to authentication, Signup, Login, and Logout.
+- User Can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
-- Users can't use certain features without logging in (reviews, liking, etc...)
+- Users can't use certain features without logging in (join an event, create an event, etc...).
 - Logged in users are directed to personal-homepage. 
-- Logged out users are directed to main-homepage
+- Logged out users are directed to main-homepage.
 
-# Movies
-- All users can view movie pages with description, 'Reviews' feature is visible (if clicked on can open a more detailed review page MAYBE)
-- All users can search movies by (Title, Genre, Release-date, Director, Actors, etc...)
+# Groups
+### Groups can be created to provide a description for what type of events the group will be host
+- All users can view groups and any events the group is putting on.
+- Only members can create a group or join a group.
+- Once you join a group, that group will be displayed on your profile page for easy access
 
+# Events
+### Events is a way for people to connect and meet others with similar interests.
+- All users can view events.
+- Only members can RSVP to attend an event and get the location for the event.
+- Only members can create an event.
 
-# Collections
-- Only logged in users can create, update, and delete their personal collections.
-- Users can view collection preview which will be displayed on the user-homepage.
-- When logged in users click the collection preview they will be redirected to collections page.
-- The collections are data-tables that are labeled as "viewed movies', 'wishlist', or 'favorites'
-- Users can read collections full-detail page.
+# User Profiles
+- Only members can have a profile which they can go on to view created events, RSVP events, and a history of attend events.
 
+# Calendars
+### The calendar feature will displayed on group pages to show any upcoming events.
+- All users can view a group's calendar to see future events.
+- The events on the calendar can be clicked to see more info about the event
 
-# Reviews
-- Logged in users can create, update, and delete comments and reviews
-- All users can read review section
-- Users can rate movies based on a numeric system
-- All user can read the average rating
-
-# Viewed Status
-- Logged in users can update view status by clicking the "viewed" button.
-
-# Bonus Features 
-
-- Search Feature
-  - All users can find movies based on keywords (title, genre, and director)
-- Light and Dark Mode
+# Bonus Features
+- Bonus: Search by location and group info (name, description)
+- Bonus: Categories
+- Bonus: Calendar (for all groups in search results)
+- Bonus: AWS Upload
+- Bonus: Google Maps
