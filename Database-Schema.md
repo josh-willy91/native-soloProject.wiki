@@ -34,21 +34,6 @@
 
 ***
 
-| Table       | userGroups |          |
-|-------------|------------|----------|
-| Column Name | Data Type  | Details  |
-| id          | int        | PK       |
-| userId      | int        | not null |
-| groupId     | int        | not null |
-| createdAt   | timestamp  |          |
-| updatedAt   | timestamp  |          |
-
-- userGroups is a join table for users and groups
-- users id references userGroups table
-- groups id references userGroups table
-
-***
-
 | Table       | groups    |          |
 |-------------|-----------|----------|
 | Column Name | Data Type | Details  |
@@ -62,17 +47,18 @@
 
 ***
 
-| Table       | rsvps     |          |
-|-------------|-----------|----------|
-| Column Name | Data Type | Details  |
-| eventId     | int       | not null |
-| userId      | int       | not null |
-| createdAt   | timestamp |          |
-| updatedAt   | timestamp |          |
+| Table       | userGroups |          |
+|-------------|------------|----------|
+| Column Name | Data Type  | Details  |
+| id          | int        | PK       |
+| userId      | int        | not null |
+| groupId     | int        | not null |
+| createdAt   | timestamp  |          |
+| updatedAt   | timestamp  |          |
 
-- rsvps is a join table for users and events
-- users id references rsvps table
-- events id references rsvps table
+- userGroups is a join table for users and groups
+- users id references userGroups table
+- groups id references userGroups table
 
 ***
 
@@ -93,4 +79,18 @@
 - users id references events table
 - venues id references events table
 - groups id references events table
+
+***
+
+| Table       | rsvps     |          |
+|-------------|-----------|----------|
+| Column Name | Data Type | Details  |
+| eventId     | int       | not null |
+| userId      | int       | not null |
+| createdAt   | timestamp |          |
+| updatedAt   | timestamp |          |
+
+- rsvps is a join table for users and events
+- users id references rsvps table
+- events id references rsvps table
 
