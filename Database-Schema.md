@@ -6,7 +6,7 @@
 | lastName       | string    | not null                |
 | username       | varchar   | unique, not null        |
 | email          | varchar   | unique, not null, email |
-| hashedPassword | varchar   | not null                |
+| hashedPassword | STRING    | not null                |
 | createdAt      | timestamp |                         |
 | updatedAt      | timestamp |                         |
 
