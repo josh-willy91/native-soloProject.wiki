@@ -4,9 +4,9 @@
 | id             | int       | PK                      |
 | firstName      | string    | not null                |
 | lastName       | string    | not null                |
-| username       | varchar   | unique, not null        |
-| email          | varchar   | unique, not null, email |
-| hashedPassword | STRING    | not null                |
+| username       | string    | unique, not null        |
+| email          | string    | unique, not null, email |
+| hashedPassword | string    | not null                |
 | createdAt      | timestamp |                         |
 | updatedAt      | timestamp |                         |
 
@@ -20,11 +20,11 @@
 |-------------|-----------|----------|
 | Column Name | Data Type | Details  |
 | id          | int       | PK       |
-| name        | varchar   | not null |
-| address     | varchar   |          |
+| name        | string    | not null |
+| address     | string    |          |
 | city        | string    | not null |
 | state       | string    | not null |
-| zipCode     | varchar   |          |
+| zipCode     | int       |          |
 | lat         | decimal   | not null |
 | lon         | decimal   | not null |
 | createdAt   | timestamp |          |
@@ -38,7 +38,7 @@
 |-------------|-----------|----------|
 | Column Name | Data Type | Details  |
 | id          | int       | PK       |
-| type        | varchar   | not null |
+| type        | string    | not null |
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
 
@@ -70,7 +70,7 @@
 | venueId     | int       | not null |
 | categoryId  | int       | not null |
 | name        | string    | not null |
-| date        | datetime  | not null |
+| date        | date      | not null |
 | capacity    | int       | not null |
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
