@@ -10,9 +10,9 @@
 | createdAt      | timestamp |                         |
 | updatedAt      | timestamp |                         |
 
-- movie_id references movies table
-- collection_id references collections table
-- review_id references reviews table
+- rsvp userId references users table
+- events hostId references users table
+- userGroups userId references users table
 
 ***
 
@@ -30,7 +30,7 @@
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
 
-
+- events venueId references venues table
 
 ***
 
@@ -43,6 +43,9 @@
 | createdAt   | timestamp  |          |
 | updatedAt   | timestamp  |          |
 
+- userGroups is a join table for users and groups
+- users id references userGroups table
+- groups id references userGroups table
 
 ***
 
@@ -54,6 +57,9 @@
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
 
+- userGroups groupId references groups table
+- events categoryId references events table
+
 ***
 
 | Table       | rsvps     |          |
@@ -63,6 +69,10 @@
 | userId      | int       | not null |
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
+
+- rsvps is a join table for users and events
+- users id references rsvps table
+- events id references rsvps table
 
 ***
 
@@ -79,6 +89,8 @@
 | createdAt   | timestamp |          |
 | updatedAt   | timestamp |          |
 
-
-
+- rsvps eventId references events table
+- users id references events table
+- venues id references events table
+- groups id references events table
 
