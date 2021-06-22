@@ -18,7 +18,7 @@ Will display a signup form.
 This page will display all the various group events, as well as a navigation bar with login/signup or logout buttons. Members will have access to join a groups or RSVP an event.
  - `GET /`
 ---
-## `/user/:id`
+## `/:id`
 ### User Profile Page
 Will display user's profile which includes any groups they joined or RSVP events.
  - `GET /user/:id`
